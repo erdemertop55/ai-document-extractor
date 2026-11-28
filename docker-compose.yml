@@ -1,0 +1,19 @@
+services:
+  api:
+    build:
+      context: ./backend/src/DocExtractor.Api
+    environment:
+      # Leave empty to run the deterministic mock extractor.
+      # Set a key to use the real Anthropic model.
+      ANTHROPIC_API_KEY: "${ANTHROPIC_API_KEY:-}"
+      Anthropic__Model: "claude-opus-5-5"
+    ports:
+      - "8080:8080"
+
+  web:
+    build:
+      context: ./frontend
+    depends_on:
+      - api
+    ports:
+      - "5173:80"
