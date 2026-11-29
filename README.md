@@ -1,6 +1,6 @@
 # AI Document Extractor (.NET 10 + React + Claude)
 
-![CI](https://github.com/USER/ai-document-extractor/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/erdemertop55/ai-document-extractor/actions/workflows/ci.yml/badge.svg)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4)
 ![React](https://img.shields.io/badge/React-18-61DAFB)
 ![License](https://img.shields.io/badge/license-MIT-green)
